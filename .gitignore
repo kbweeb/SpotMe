@@ -66,3 +66,5 @@ tmp/
 *.mp3
 *.zip
 lKjnbj.ho'hg
+__pycache__/
+*.pyc
